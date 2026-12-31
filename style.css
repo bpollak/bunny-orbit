@@ -11,7 +11,7 @@ img{max-width:100%;height:auto;display:block}
 :focus-visible{outline:3px solid var(--mint);outline-offset:4px;border-radius:8px}
 .skip{position:absolute;left:16px;top:-60px;background:#fff;color:#111;padding:10px 16px;border-radius:12px;z-index:9}.skip:focus{top:12px}
 header{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:auto;padding:22px 28px}
-.logo{font-size:34px;font-weight:700;color:#fff;text-decoration:none;text-shadow:0 3px 0 #4a3fa0;letter-spacing:-.5px}.logo span{color:var(--gold)}
+.logo{white-space:nowrap;font-size:34px;font-weight:700;color:#fff;text-decoration:none;text-shadow:0 3px 0 #4a3fa0;letter-spacing:-.5px}.logo span{color:var(--gold)}
 nav{display:flex;gap:8px}nav a{color:#fff;text-decoration:none;font-weight:500;padding:10px 14px;border-radius:14px}nav a:hover{background:#ffffff1c}
 .hero{min-height:min(100svh,980px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:24px;padding:100px max(28px,calc((100vw - 1184px)/2)) 150px;
  background:linear-gradient(#0d114200 72%,var(--night) 99%),linear-gradient(90deg,#0a0d3899,#0a0d3800 62%),url(assets/sky.webp) 50% 100%/cover}
@@ -43,5 +43,6 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:12px;fl
  .hero .lead{margin:14px auto 0}.soon{margin-top:12px;font-size:20px}.demo{width:min(100%,430px)}
  .games{grid-template-columns:repeat(2,minmax(0,1fr))}.shots,.daily{grid-template-columns:minmax(0,1fr);gap:44px}.bunnies{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:560px){body{font-size:18px}header{padding:14px 18px}.logo{font-size:29px}.games{grid-template-columns:minmax(0,1fr);gap:26px}.hero{padding-left:18px;padding-right:18px}.games img{width:66px}.bunnies img{width:116px}h3{font-size:22px}}
+@media(max-width:560px){body{font-size:18px}header{padding:14px 18px}.logo{font-size:26px}.games{grid-template-columns:minmax(0,1fr);gap:26px}.hero{padding-left:18px;padding-right:18px}.games img{width:66px}.bunnies img{width:116px}h3{font-size:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:380px){header{padding:14px}.logo{font-size:23px}header nav{gap:0}header nav a{padding:10px 8px}}
