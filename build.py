@@ -1,6 +1,6 @@
-"""Writes the three pages. Set SITE to the custom domain once it is live, then run: python3 build.py"""
+"""Writes the three pages. SITE is the live address (also in CNAME). Rebuild with: python3 build.py"""
 import json
-SITE='https://bpollak.github.io/bunny-orbit/'
+SITE='https://bunnyorbit.com/'
 CONTACT='https://brettcpollak.com/contact'
 def page(path,title,desc,body,script='',ld=''):
     up='../' if path else ''
