@@ -1,6 +1,6 @@
 # Bunny Orbit website
 
-The site for [Bunny Orbit](https://bpollak.github.io/bunny-orbit/), a one-tap game for iPhone and iPad.
+The site for [Bunny Orbit](https://bunnyorbit.com/), a one-tap game for iPhone and iPad.
 
 Edit the text in `build.py`, then run `python3 build.py` to write the pages. Set `SITE` there when the address changes.
 
