@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bpollak.github.io/moonhop/sitemap.xml
